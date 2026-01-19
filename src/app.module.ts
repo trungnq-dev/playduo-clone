@@ -5,6 +5,8 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import configuration from './config/configuration';
 import { dataSourceOptions } from './config/typeorm.config';
+import { AuthModule } from './modules/auth/auth.module';
+import { UsersModule } from './modules/users/users.module';
 
 @Module({
   imports: [
@@ -24,6 +26,10 @@ import { dataSourceOptions } from './config/typeorm.config';
       }),
       inject: [ConfigService],
     }),
+
+    // Feature Modules
+    UsersModule,
+    AuthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
