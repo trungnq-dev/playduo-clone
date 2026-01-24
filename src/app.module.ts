@@ -7,6 +7,8 @@ import configuration from './config/configuration';
 import { dataSourceOptions } from './config/typeorm.config';
 import { AuthModule } from './modules/auth/auth.module';
 import { UsersModule } from './modules/users/users.module';
+import { GamesModule } from './modules/games/games.module';
+import { PlayersModule } from './modules/players/players.module';
 
 @Module({
   imports: [
@@ -30,6 +32,8 @@ import { UsersModule } from './modules/users/users.module';
     // Feature Modules
     UsersModule,
     AuthModule,
+    GamesModule,
+    PlayersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
